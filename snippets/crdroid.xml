@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="crdroid" fetch="https://github.com/" sync-c="true" sync-j="4" revision="refs/heads/17.0" />
+  <remote name="crdroid-gitlab" fetch="https://gitlab.com/" sync-c="true" sync-j="4" revision="refs/heads/17.0" />
+  <project path="android" name="android" remote="mygithub" revision="refs/heads/17.0" />
+  <project path="build/make" name="crdroidandroid/android_build" groups="pdk,sysui-studio" remote="crdroid" revision="7e64a10addedeafe99bb2d7563fdcd042c485243" upstream="refs/heads/17.0">
+    <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
+    <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
+    <linkfile src="core" dest="build/core" />
+    <linkfile src="envsetup.sh" dest="build/envsetup.sh" />
+    <linkfile src="target" dest="build/target" />
+    <linkfile src="tools" dest="build/tools" />
+  </project>
+  <project path="build/soong" name="crdroidandroid/android_build_soong" groups="pdk,tradefed,sysui-studio" remote="crdroid" revision="a30ba97c8a46501e96e88e2943854507cf17de51" upstream="refs/heads/17.0" />
+  <project path="art" name="crdroidandroid/android_art" groups="pdk" remote="crdroid" revision="2dff036e7261bb5c43e001a148f129f6f219f41f" upstream="refs/heads/17.0" />
+  <project path="bionic" name="crdroidandroid/android_bionic" groups="pdk" remote="crdroid" revision="3ea587bfb636f76c9a57fa2d7876a5c3751d6676" upstream="refs/heads/17.0" />
+  <project path="bootable/recovery" name="crdroidandroid/android_bootable_recovery" groups="pdk" remote="crdroid" revision="497e86a601bd78409a6ab6bc7cea1b17d5bfde4a" upstream="refs/heads/17.0" />
+  <project path="device/lineage/sepolicy" name="crdroidandroid/android_device_crdroid_sepolicy" remote="crdroid" revision="a15760a36ec7b541e0afbc15f4416994360973b6" upstream="refs/heads/17.0" />
+  <project path="external/bouncycastle" name="crdroidandroid/android_external_bouncycastle" groups="pdk" remote="crdroid" revision="ecb77c9b060ac6a66f4023adbae6f6deeeecbe97" upstream="refs/heads/17.0" />
+  <project path="external/FadingEdgeLayout" name="crdroidandroid/android_external_FadingEdgeLayout" remote="crdroid" revision="0165827a1c0c7076faa236fb01dcd5f877595ecf" upstream="refs/heads/17.0" />
+  <project path="external/jemalloc_new" name="crdroidandroid/android_external_jemalloc-new" groups="pdk" remote="crdroid" revision="6f2a10372046e80ed07b2c07e412fcaa2c83e878" upstream="refs/heads/17.0" />
+  <project path="frameworks/av" name="crdroidandroid/android_frameworks_av" groups="pdk,sysui-studio" remote="crdroid" revision="abf988810f5f2da1de4a302233bd4e02570e135c" upstream="refs/heads/17.0" />
+  <project path="frameworks/base" name="crdroidandroid/android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="crdroid" revision="cb474fe2accb609570e4c2d62836e1527f813b7b" upstream="refs/heads/17.0" />
+  <project path="frameworks/libs/systemui" name="crdroidandroid/android_frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="crdroid" revision="f74e6a0af8dde2fd93a5d1da95035f3b671fccf1" upstream="refs/heads/17.0" />
+  <project path="frameworks/native" name="crdroidandroid/android_frameworks_native" groups="pdk,sysui-studio" remote="crdroid" revision="5a58b206d94893f410555242fca1a391f942f098" upstream="refs/heads/17.0" />
+  <project path="frameworks/opt/net/wifi" name="crdroidandroid/android_frameworks_opt_net_wifi" groups="pdk,sysui-studio" remote="crdroid" revision="a731178c079c24d3699b8b7150144daa0e262ee6" upstream="refs/heads/17.0" />
+  <project path="frameworks/opt/telephony" name="crdroidandroid/android_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="crdroid" revision="3c170487f491c285b0447d4f7ff38ba37624e714" upstream="refs/heads/17.0" />
+  <project path="hardware/interfaces" name="crdroidandroid/android_hardware_interfaces" groups="pdk,sysui-studio" remote="crdroid" revision="a10a565d478b24e483d495cb2736f77f72756c56" upstream="refs/heads/17.0" />
+  <project path="hardware/lineage/interfaces" name="crdroidandroid/android_hardware_lineage_interfaces" remote="crdroid" revision="0511e519cfa9e185b9479cf1177b73a17d60879e" upstream="refs/heads/17.0" />
+  <project path="hardware/qcom-caf/sm8150/display" name="crdroidandroid/android_hardware_qcom_display" groups="qcom" revision="240696409b9f9072bfc5b514767daca7a8b02a06" upstream="refs/heads/17.0-caf-sm8150" />
+  <project path="lineage-sdk" name="crdroidandroid/android_lineage-sdk" remote="crdroid" revision="893039b2f0a13e01128b73f1aaa5d02da4c371da" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Backgrounds" name="crdroidandroid/android_packages_apps_Backgrounds" remote="crdroid" revision="30cf4d5445659bea6b606e8294781be0ea544a16" upstream="refs/heads/17.0" />
+  <project path="packages/apps/ColumbusService" name="crdroidandroid/android_packages_apps_ColumbusService" remote="crdroid" revision="dc2ed5eb0100529bac23657108d5667997e13ada" upstream="refs/heads/17.0" />
+  <project path="packages/apps/crDroidSettings" name="crdroidandroid/android_packages_apps_crDroidSettings" remote="crdroid" revision="7aad21c8dfe8d3678aadcfa45d1e9491999f7e97" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Dialer" name="crdroidandroid/android_packages_apps_Dialer" groups="pdk-fs" remote="crdroid" revision="d2b610a41cd3887512d9f918c66c439945be29b5" upstream="refs/heads/17.0" />
+  <project path="packages/apps/DocumentsUI" name="crdroidandroid/android_packages_apps_DocumentsUI" groups="pdk-cw-fs,pdk-fs" remote="crdroid" revision="bc928b60cee2fcc8a11480ad298d6675c444d193" upstream="refs/heads/17.0" />
+  <project path="packages/apps/FaceUnlock" name="crdroidandroid/android_packages_apps_FaceUnlock" remote="crdroid-gitlab" revision="3ccad76897e478c709649e0a7460e4efe3447ccf" upstream="refs/heads/17.0" />
+  <project path="packages/apps/GameSpace" name="crdroidandroid/android_packages_apps_GameSpace" remote="crdroid" revision="985f3a13e85359da2f1f6e5245de706c96ac4037" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Glimpse" name="crdroidandroid/android_packages_apps_Glimpse" remote="crdroid" revision="1dc530da57a70ee881a51ea54eeb9b0835cabb23" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Launcher3" name="crdroidandroid/android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="crdroid" revision="9e494d312c690d587375e5de687e9aeae41a3d85" upstream="refs/heads/17.0" />
+  <project path="packages/apps/LineageParts" name="crdroidandroid/android_packages_apps_LineageParts" remote="crdroid" revision="303dafb87f38d0c0d4ac5b0542b0d696a08a796d" upstream="refs/heads/17.0" />
+  <project path="packages/apps/LMOFreeform" name="crdroidandroid/android_packages_apps_LMOFreeform" remote="crdroid" revision="313ef8b6c5ef503e06dc122ba0c40b2b8ada85e9" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Matlog" name="crdroidandroid/android_packages_apps_Matlog" remote="crdroid" revision="042fa260e19f4f892eb28672ee854e83630477f2" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Messaging" name="crdroidandroid/android_packages_apps_Messaging" groups="pdk-fs" remote="crdroid" revision="e498a558ca9c0dbd996d56e30152a276fb1c205a" upstream="refs/heads/17.0" />
+  <project path="packages/apps/OmniStyle" name="crdroidandroid/android_packages_apps_OmniStyle" remote="crdroid" revision="dc16dccebbde6f2d1c936b0b44923e5e859d0222" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Sandbox" name="crdroidandroid/android_packages_apps_Sandbox" remote="crdroid" revision="e697707ef7237109f6883e79df057ccccff97e8d" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Settings" name="crdroidandroid/android_packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="crdroid" revision="3e97ac56300ddb4827abfec8a41b5ac7c0e75319" upstream="refs/heads/17.0" />
+  <project path="packages/apps/SettingsIntelligence" name="crdroidandroid/android_packages_apps_SettingsIntelligence" groups="pdk-fs" remote="crdroid" revision="a5a70e55b2624eaab4fb987a9676b556334295c4" upstream="refs/heads/17.0" />
+  <project path="packages/apps/SetupWizard" name="crdroidandroid/android_packages_apps_SetupWizard" remote="crdroid" revision="760c19aa7df435ac2213db6aec67de765567375f" upstream="refs/heads/17.0" />
+  <project path="packages/apps/ThemePicker" name="crdroidandroid/android_packages_apps_ThemePicker" groups="pdk-fs,sysui-studio" remote="crdroid" revision="8e2500e1efdd03473ccce7014b236b0d09b550a9" upstream="refs/heads/17.0" />
+  <project path="packages/apps/ThemeStore" name="crdroidandroid/android_packages_apps_ThemeStore" remote="crdroid" revision="5f710ce20573105945af2e2c5a9da460d8e70ba2" upstream="refs/heads/17.0" />
+  <project path="packages/apps/Updater" name="crdroidandroid/android_packages_apps_Updater" remote="crdroid" revision="69eac1c187ca635c36bf6ab5468a751d4f9207a0" upstream="refs/heads/17.0" />
+  <project path="packages/apps/WallpaperPicker2" name="crdroidandroid/android_packages_apps_WallpaperPicker2" groups="pdk-fs,sysui-studio" remote="crdroid" revision="572fad79d37f46c287c620d3e05adb1dfca7adc6" upstream="refs/heads/17.0" />
+  <project path="packages/inputmethods/LatinIME" name="crdroidandroid/android_packages_inputmethods_LatinIME" groups="pdk-fs" remote="crdroid" revision="113f0595d779a8010cc8b6f8d9416e92253581b9" upstream="refs/heads/17.0" />
+  <project path="packages/modules/Bluetooth" name="crdroidandroid/android_packages_modules_Bluetooth" groups="pdk" remote="crdroid" revision="f931ae142d015d9e73ab675687ee4f70b10f60b2" upstream="refs/heads/17.0" />
+  <project path="packages/modules/Connectivity" name="crdroidandroid/android_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="crdroid" revision="67ba40de1bf03a714c6cf0afc1d5c8e244ad6ed9" upstream="refs/heads/17.0" />
+  <project path="packages/modules/Permission" name="crdroidandroid/android_packages_modules_Permission" groups="pdk-cw-fs,pdk-fs" remote="crdroid" revision="6a48230452a7f839ee222ce4ee185046c7dd10b2" upstream="refs/heads/17.0" />
+  <project path="packages/modules/RemoteKeyProvisioning" name="crdroidandroid/android_packages_modules_RemoteKeyProvisioning" groups="pdk-cw-fs,pdk-fs" remote="crdroid" revision="7ea1d14340b55bb612dfd3d643259fc6fa72e8bf" upstream="refs/heads/17.0" />
+  <project path="packages/modules/Wifi" name="crdroidandroid/android_packages_modules_Wifi" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="crdroid" revision="2302cc2649bd802d9f358ca3d336b68362242418" upstream="refs/heads/17.0" />
+  <project path="packages/resources/apps" name="crdroidandroid/android_packages_resources_apps" remote="crdroid" revision="169d78587639310de66880642e14de6e95909748" upstream="refs/heads/17.0" />
+  <project path="packages/resources/devicesettings" name="crdroidandroid/android_packages_resources_devicesettings" remote="crdroid" revision="2d6b54cad260d11c6b79519b04543fb6f575dcdc" upstream="refs/heads/17.0" />
+  <project path="packages/services/DeviceAsWebcam" name="crdroidandroid/android_packages_services_DeviceAsWebcam" groups="pdk-cw-fs,pdk-fs" remote="crdroid" revision="2c60ea2f625079167bc16c0423f328c660e913f6" upstream="refs/heads/17.0" />
+  <project path="packages/services/OmniJaws" name="crdroidandroid/android_packages_services_OmniJaws" remote="crdroid" revision="ea960ca4b66f4921334d173ed955978a342d6691" upstream="refs/heads/17.0" />
+  <project path="packages/services/Telecomm" name="crdroidandroid/android_packages_services_Telecomm" groups="pdk-cw-fs,pdk-fs" remote="crdroid" revision="1d2ddee18a85938b9a6762062b4043a82e9f54fd" upstream="refs/heads/17.0" />
+  <project path="packages/services/Telephony" name="crdroidandroid/android_packages_services_Telephony" groups="pdk-cw-fs,pdk-fs" remote="crdroid" revision="3d65c33c883cf3f73830bcc4de5ed0c0913f7ca7" upstream="refs/heads/17.0" />
+  <project path="system/core" name="crdroidandroid/android_system_core" groups="pdk" remote="crdroid" revision="5247f33f4e9ebc8ce132ed170c6b9b9ba1cade59" upstream="refs/heads/17.0" />
+  <project path="system/fs/fs_mgr" name="crdroidandroid/android_system_fs_fs_mgr" groups="pdk" remote="crdroid" revision="8dba15cb6f412dcb37eeb371cbfbbfb4aa733793" upstream="refs/heads/17.0" />
+  <project path="system/memory/libmeminfo" name="crdroidandroid/android_system_memory_libmeminfo" groups="pdk" remote="crdroid" revision="e970d14536c482bc08f46b93ed2a6185f83a165c" upstream="refs/heads/17.0" />
+  <project path="system/sepolicy" name="crdroidandroid/android_system_sepolicy" groups="pdk" remote="crdroid" revision="96cb3333cc4ff6f5a3811c8c84a0baca6a03cdb2" upstream="refs/heads/17.0" />
+  <project path="system/update_engine" name="crdroidandroid/android_system_update_engine" groups="pdk" remote="crdroid" revision="ae2176902e6052345baaba4d123b8d7a7122e552" upstream="refs/heads/17.0" />
+  <project path="system/vold" name="crdroidandroid/android_system_vold" groups="pdk" remote="crdroid" revision="598b1db66fec50b82a2571681c68dad8390e71be" upstream="refs/heads/17.0" />
+  <project path="vendor/addons" name="crdroidandroid/android_vendor_addons" remote="crdroid" revision="36c00e84eef29a1b7b521a20b28df6dba08a676a" upstream="refs/heads/17.0" />
+  <project path="vendor/crDroidOTA" name="crdroidandroid/android_vendor_crDroidOTA" remote="crdroid" revision="4f3e0deec20ed8350afedaf6d8c4133db34d0996" upstream="refs/heads/17.0" />
+  <project path="vendor/lineage" name="crdroidandroid/android_vendor_crdroid" remote="crdroid" revision="4f2e1d5fb1e6206f801077f9a4decf1c07dbaf56" upstream="refs/heads/17.0" />
+  <project path="vendor/themes" name="crdroidandroid/android_vendor_themes" remote="crdroid" revision="4caec29fa3c707e6400d11023cfbb5284de2cbe2" upstream="refs/heads/17.0" />
+</manifest>
+
